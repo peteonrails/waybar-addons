@@ -1,0 +1,83 @@
+/* nwg-drawer stylesheet - matches waybar theme */
+
+window {
+    background-color: rgba(25, 25, 31, 0.95);
+    color: #e3e3ea;
+    border-radius: 12px;
+    border: 1px solid rgba(104, 88, 120, 0.3);
+}
+
+/* Search entry */
+entry {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #e3e3ea;
+    border-radius: 6px;
+    border: 1px solid rgba(104, 88, 120, 0.5);
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 14px;
+}
+
+entry:focus {
+    border-color: #685878;
+    box-shadow: 0 0 8px rgba(104, 88, 120, 0.6);
+}
+
+/* Application buttons */
+button {
+    background: none;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 8px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: rgba(104, 88, 120, 0.3);
+    box-shadow: 0 0 10px rgba(104, 88, 120, 0.4);
+}
+
+button:active {
+    background-color: rgba(104, 88, 120, 0.5);
+}
+
+/* Button labels */
+button label {
+    color: #e3e3ea;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Application icons */
+image {
+    background: none;
+    border: none;
+    margin: 4px;
+}
+
+/* Category buttons */
+#category-button {
+    margin: 5px 8px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+#category-button:hover {
+    background-color: rgba(104, 88, 120, 0.25);
+}
+
+/* Pinned applications box */
+#pinned-box {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid rgba(104, 88, 120, 0.4);
+}
+
+/* Files box */
+#files-box {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid rgba(104, 88, 120, 0.3);
+    border-radius: 6px;
+}

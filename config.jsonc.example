@@ -1,0 +1,413 @@
+{
+    // ============================================================================
+    // DEPENDENCIES - Install these packages for full functionality
+    // ============================================================================
+    //
+    // REQUIRED:
+    // - waybar - The status bar itself
+    // - kitty - Terminal emulator (or substitute with your preferred terminal)
+    // - jq - JSON parsing for various scripts
+    //
+    // HIGHLY RECOMMENDED:
+    // - hyprctl - Hyprland control (included with Hyprland)
+    // - nwg-drawer - Application launcher
+    // - fuzzel - Menu for power menu and other selections
+    // - mako, makoctl - Notification daemon for DND toggle
+    //
+    // WIDGET DEPENDENCIES:
+    // Network:
+    //   - nmtui or nm-applet - Network management
+    //
+    // Recording:
+    //   - wf-recorder OR gpu-screen-recorder - Screen recording
+    //
+    // Temperature:
+    //   - lm_sensors (sensors command) - Hardware temperature monitoring
+    //
+    // Package Updates (Arch-based systems):
+    //   - checkupdates (from pacman-contrib)
+    //   - pamac (Manjaro) OR pacseek OR topgrade - Update managers
+    //
+    // Clipboard:
+    //   - cliphist - Clipboard history manager
+    //   - wl-paste (from wl-clipboard) - Clipboard utilities
+    //
+    // Weather:
+    //   - curl - For API requests
+    //   - See scripts/tempestwx.sh for Tempest Weather setup
+    //
+    // Backlight:
+    //   - brightnessctl - Brightness control
+    //
+    // Audio:
+    //   - pulsemixer OR pavucontrol - Audio mixer
+    //
+    // Bluetooth:
+    //   - bluetuith OR blueman - Bluetooth manager
+    //   - rfkill - Toggle bluetooth radio
+    //
+    // System Monitor:
+    //   - btop OR htop - System resource monitor
+    //
+    // Blue Light Filter:
+    //   - wlsunset - Wayland color temperature adjuster
+    //
+    // Calendar:
+    //   - calcurse - Terminal calendar
+    //
+    // Media Control:
+    //   - playerctl - Media player control
+    //
+    // GitHub (optional):
+    //   - gh - GitHub CLI for notifications
+    //
+    // Power Menu:
+    //   - fuzzel - Menu selector
+    //   - swaylock-effects - Screen locker (or substitute with your preferred locker)
+    //   - systemd - For suspend/reboot/shutdown commands
+    //
+    // Workspace Icons (Hyprland):
+    //   - python3 - For hyprworkstyle.py
+    //   - socat - Event socket listener
+    //
+    // ============================================================================
+    // End of dependencies
+    // ============================================================================
+
+    "layer": "top", // Waybar at top layer
+    "position": "top", // Waybar position (top|bottom|left|right)
+    "height": 30, // Auto-height is used when commented
+    // "width": 1280, // Full screen width when commented
+    "spacing": 6, // Gaps between modules (in px)
+    // See `man waybar` for more configuration options
+
+// Configuration - modules-left
+
+    "modules-left": [
+        "image#launcher",
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+// Configuration - modules-center
+
+    "modules-center": [
+        "hyprland/submap",
+        "network",
+        "custom/wf-recorder"
+    ],
+
+// Configuration - modules-right
+
+    "modules-right": [
+        "custom/weather",
+        "temperature",
+        "custom/pacman",
+        "custom/clipboard",
+        "custom/keyboard-layout",
+        "idle_inhibitor",
+        "cpu",
+        "memory",
+        "backlight",
+        "pulseaudio",
+        "custom/sunset",
+        "bluetooth",
+        "battery",
+        "tray",
+        "clock",
+        "custom/dnd",
+        "custom/power"
+    ],
+
+    "image#launcher": {
+        "path": "~/.config/waybar/icons/arch.png",  // Change to your distro icon (see README)
+        "on-click": "exec nwg-drawer",
+        "tooltip": false,
+        "size": 36
+    },
+
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate",
+        "all-outputs": true,
+        "show-special": false,
+        "sort-by-number": true
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 120,
+        "separate-outputs": true
+    },
+
+    "hyprland/submap": {
+        "format": "<span style=\"italic\">  {}</span>",
+        "tooltip": false
+    },
+
+    "network": {
+        "format-disabled": " Disabled",
+        "format-wifi": " {bandwidthDownBits:>} 󰶡 {bandwidthUpBits:>} 󰶣",
+        "tooltip-format-wifi": "{essid}",
+        "format-ethernet": "󰈀 {bandwidthDownBits:>} 󰶡 {bandwidthUpBits:>} 󰶣",
+        "tooltip-format-ethernet": "{ifname}: {ipaddr}/{cidr}",
+        "format-disconnected": " Disconnected",
+        "on-click": "kitty --class floating_shell -e nmtui",
+        "interval": 2
+    },
+
+    "custom/wf-recorder": {
+        "interval": "once",
+        "return-type": "json",
+        "format": "{}",
+        "exec": "echo '{\"class\": \"recording\",\"text\":\"\t󰑊 - Recording Active\",\"tooltip\":\"Click to stop recording\"}'",
+        "exec-if": "pgrep wf-recorder || pgrep gpu-screen-recorder",
+        "on-click": "pkill -SIGINT wf-recorder || pkill -SIGINT gpu-screen-recorder; waybar-signal recorder",
+        "signal": 8
+    },
+
+    "temperature": {
+        "critical-threshold": 90,
+        "interval": 5,
+        "format": "{icon}",
+        "tooltip-format": "{temperatureC}°C",
+        "format-icons": [
+            "",
+            "",
+            ""
+        ],
+        "tooltip": true,
+        "on-click": "kitty --class floating_shell -e watch sensors"
+    },
+    "custom/pacman": {
+        "format": "󰀼 {}",
+        "interval": 3600,
+        "return-type": "json",
+        "exec-if": "~/.config/waybar/scripts/checkupdates.sh check",
+        "exec": "~/.config/waybar/scripts/checkupdates.sh status",
+        "on-click": "hyprctl dispatch exec ~/.config/waybar/scripts/checkupdates.sh upgrade",
+        "on-click-middle": "waybar-signal pacman",
+        "signal": 14
+    },
+    "custom/clipboard": {
+        "format": "󰨸 ",
+        "interval": "once",
+        "return-type": "json",
+        "on-click": "hyprctl dispatch exec '$clipboard'; waybar-signal clipboard",
+        "on-click-right": "hyprctl dispatch exec '$clipboard-del'; waybar-signal clipboard",
+        "on-click-middle": "rm -f ~/.cache/cliphist/db; waybar-signal clipboard",
+        "exec": "printf '{\"tooltip\":\"%s\"}' $(cliphist list | wc -l)' item(s) in the clipboard\r(Mid click to clear)'",
+        "exec-if": "[ -x \"$(command -v cliphist)\" ] && [ $(cliphist list | wc -l) -gt 0 ]",
+        "signal": 9
+    },
+    "custom/weather": {
+        "format": "{}",
+        "tooltip": true,
+        "interval": 3600,
+        "exec": "~/.config/waybar/scripts/tempestwx.sh",
+        "return-type": "json",
+        "on-click": "xdg-open \"https://tempestwx.com/station/YOUR_STATION_ID/\"",
+        "on-click-right": "waybar-signal weather",
+        "signal": 16
+    },
+
+    "custom/keyboard-layout": {
+      	"exec": "hyprctl devices -j | jq -r '.keyboards[] | select(.main == true) | .active_keymap'",
+        "format": "",
+        // Interval set only as a fallback; use signal to update the module more immediately
+        "interval": 30,
+        // Configure Hyprland to send signals to Waybar on keyboard layout changes
+        "signal": 1,
+        "on-click": "~/.config/waybar/scripts/keyhint.sh"
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        },
+        "tooltip-format-activated": "Idle Inhibitor Activated",
+        "tooltip-format-deactivated": "Idle Inhibitor Deactivated"
+    },
+
+    "cpu": {
+        "interval": 5,
+        "format": " {usage:>3}%",
+        "states": {
+            "warning": 70,
+            "critical": 90,
+        },
+        "on-click": "kitty --class waybar_htop -e btop"
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "{:>3}%",
+        "on-click": "kitty --class waybar_htop -e htop",
+        "states": {
+            "warning": 70,
+            "critical": 90
+        }
+    },
+
+    "backlight": {
+        "format": "{icon} {percent}%",
+        "format-icons": ["󰄰", "󰪞", "󰪟", "󰪠", "󰪡", "󰪢", "󰪣", "󰪤", "󰪥"],
+        "tooltip-format": "Backlight (Scroll): {percent:}%",
+        "on-scroll-down": "brightnessctl -c backlight set 5%-",
+        "on-scroll-up": "brightnessctl -c backlight set +5%"
+    },
+
+    "pulseaudio": {
+        "scroll-step": 2,
+        "format": "{icon} {volume}%",
+        "format-muted":"󰝟 muted",
+        "format-icons": {
+            "headphones": "",
+            "handsfree": "",
+            "headset": "",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "on-click": "kitty --class floating_shell -e pulsemixer"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    },
+
+
+    "clock": {
+	"interval": 1,
+        // "format-alt": "󰅐 {:%OI:%M %p}",
+        "format": "{:%e %b %Y %H:%M:%S}",
+        "tooltip-format": " {:%A %m/%d}\n\n<tt><big>{calendar}</big></tt>",
+	//"on-click": "hyprctl dispatch exec \\$calendar"
+	"on-click": "kitty --class floating_shell -e calcurse"
+    },
+
+    "bluetooth": {
+        "format": "  ",
+        "format-disabled": "  ",
+        "on-click": "kitty --class floating_shell bluetuith",
+        "on-click-right": "rfkill toggle bluetooth",
+        "tooltip-format": "{}"
+    },
+
+    "tray": {
+        "icon-size": 20,
+        "spacing":10
+     },
+
+    "custom/power": {
+        "format":"⏻",
+        "on-click": "exec ~/.config/waybar/scripts/power_menu.sh",
+        "tooltip": false
+    },
+    "custom/dnd": {
+        "interval": "once",
+        "return-type": "json",
+        "format": "{} {icon} ",
+        "format-icons": {
+            "default": "󰚢",
+            "dnd": "󰚣"
+        },
+        "on-click": "~/.config/waybar/scripts/dnd.sh toggle; waybar-signal dnd",
+        "on-click-right": "~/.config/waybar/scripts/dnd.sh restore",
+        "exec": "~/.config/waybar/scripts/dnd.sh status",
+        "signal": 11
+    },
+
+    // For laptops
+    "custom/adaptive-light": {
+        "interval": "once",
+        "tooltip": true,
+        "return-type": "json",
+        "format": "{icon}",
+        "format-icons": {
+            "on": "󰃡",
+            "off": "󰃠"
+        },
+        "exec": "~/.config/sway/scripts/wluma.sh",
+        "on-click": "~/.config/sway/scripts/wluma.sh toggle",
+        "exec-if": "~/.config/sway/scripts/wluma.sh check",
+        "signal": 12
+    },
+    "custom/scratchpad": {
+        "interval": "once",
+        "return-type": "json",
+        "format": "{icon}",
+        "format-icons": {
+            "one": "󰖯",
+            "many": "󰖲"
+        },
+        "exec": "/bin/sh ~/.config/sway/scripts/scratchpad.sh",
+        "on-click": "hyprctl dispatch togglespecialworkspace",
+        "signal": 7
+    },
+    "custom/sunset": {
+        "interval": "once",
+        "tooltip": true,
+        "return-type": "json",
+        "format": "{icon}",
+        "format-icons": {
+            "on": "󰌵",
+            "off": "󰌶"
+        },
+        "exec": "fallback_latitude=50.1 fallback_longitude=8.7 latitude= longitude= ~/.config/waybar/scripts/sunset.sh",
+        "on-click": "~/.config/waybar/scripts/sunset.sh toggle",
+        "exec-if": "~/.config/waybar/scripts/sunset.sh check",
+        "signal": 6
+    },
+    "custom/theme": {
+        "format": "{icon}",
+        "interval": 300,
+        "tooltip": true,
+        "format-icons": {
+            "light": "",
+            "dark": "",
+            "auto_light": "󱩷",
+            "auto_dark": "󱩸"
+        },
+        "return-type": "json",
+        "exec-if": "~/.config/sway/scripts/theme-toggle.sh check",
+        "exec": "~/.config/sway/scripts/theme-toggle.sh status",
+        "on-click": "~/.config/sway/scripts/theme-toggle.sh toggle",
+        "on-click-right": "~/.config/sway/scripts/theme-toggle.sh auto-toggle",
+        "signal": 17
+    },
+
+    "custom/github": {
+        "interval": 300,
+        "tooltip": false,
+        "return-type": "json",
+        "format": " {}",
+        "exec": "gh api '/notifications' -q '{ text: length }' | cat -",
+        "exec-if": "[ -x \"$(command -v gh)\" ] && gh auth status 2>&1 | grep -q -m 1 'Logged in' && test $(gh api '/notifications' -q 'length') -ne 0",
+        "on-click": "test $(gh api '/notifications' -q 'length') -ne 0 && xdg-open https://github.com/notifications && sleep 30 && waybar-signal github",
+        "signal": 4
+    },
+    "custom/playerctl": {
+        "interval": "once",
+        "tooltip": true,
+        "return-type": "json",
+        "format": "{icon}",
+        "format-icons": {
+            "Playing": "󰏦",
+            "Paused": "󰐍"
+        },
+        "exec": "playerctl metadata --format '{\"alt\": \"{{status}}\", \"tooltip\": \"{{playerName}}:  {{markup_escape(title)}} - {{markup_escape(artist)}}\" }'",
+        "on-click": "playerctl play-pause",
+        "on-click-right": "playerctl next",
+        "on-scroll-up": "playerctl position 10+",
+        "on-scroll-down": "playerctl position 10-",
+        "signal": 5
+    }
+}

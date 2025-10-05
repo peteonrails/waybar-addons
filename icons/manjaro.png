@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html class="client-nojs skin-citizen-light" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Manjaro</title>
+<script>document.documentElement.className="client-js skin-citizen-light";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"9352017102d7ee87a4b0534a","wgCSPNonce":!1,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"Main_Page","wgTitle":"Main Page","wgCurRevisionId":53522,"wgRevisionId":53522,"wgArticleId":1,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Top level"],"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Main_Page","wgRelevantArticleId":1,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgIsMainPage":!0,"wgMediaViewerOnClick":!0,
+"wgMediaViewerEnabledByDefault":!0,"wgULSAcceptLanguageList":[],"wgULSCurrentAutonym":"English","wgMFDisplayWikibaseDescriptions":{"search":!1,"nearby":!1,"watchlist":!1,"tagline":!1},"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgULSPosition":"personal","wgEditSubmitButtonLabelPublish":!1,"wgTranslatePageTranslation":"source"};RLSTATE={"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate":"ready","ext.translate.tag.languages":"ready","skins.citizen.styles":"ready","skins.citizen.styles.fonts":"ready","skins.citizen.icons":"ready","skins.citizen.icons.ca":"ready","skins.citizen.icons.es":"ready","skins.citizen.icons.n":"ready","skins.citizen.icons.t":"ready","skins.citizen.icons.pt":"ready","skins.citizen.icons.footer":"ready","skins.citizen.styles.sections":"ready","skins.citizen.icons.sections":"ready","skins.citizen.styles.toc":"ready",
+"skins.citizen.styles.sitestats":"ready","skins.citizen.styles.debug":"ready","ext.uls.pt":"ready","ext.CookieWarning.styles":"ready","oojs-ui-core.styles":"ready","oojs-ui.styles.indicators":"ready","mediawiki.widgets.styles":"ready","oojs-ui-core.icons":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","skins.citizen.scripts","skins.citizen.scripts.sections","skins.citizen.scripts.toc","mmv.head","mmv.bootstrap.autostart","ext.uls.interface","ext.CookieWarning","ext.moderation.notify","ext.moderation.notify.desktop","ext.moderation.ve","ext.moderation.ajaxhook","ext.visualEditor.desktopArticleTarget.init","ext.visualEditor.targetLoader","ext.translate.pagetranslation.uls"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});});</script>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=ext.CookieWarning.styles%7Cext.translate%7Cext.translate.tag.languages%7Cext.uls.pt%7Cext.visualEditor.desktopArticleTarget.noscript%7Cmediawiki.widgets.styles%7Coojs-ui-core.icons%2Cstyles%7Coojs-ui.styles.indicators%7Cskins.citizen.icons%2Cstyles%7Cskins.citizen.icons.ca%2Ces%2Cfooter%2Cn%2Cpt%2Csections%2Ct%7Cskins.citizen.styles.debug%2Cfonts%2Csections%2Csitestats%2Ctoc&amp;only=styles&amp;skin=citizen"/>
+<script async="" src="/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=citizen"></script>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=citizen"/>
+<meta name="generator" content="MediaWiki 1.36.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#131a21"/>
+<meta name="google-site-verification" content="v6PClftSd5zHZAuSJyRpCl1fewbsYfYDp2-opMdPPXE"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="manifest" href="//wiki.manjaro.org/api.php?action=webapp-manifest"/>
+<link rel="shortcut icon" href="/images/favicon.png"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch_desc.php" title="Manjaro (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="//wiki.manjaro.org/api.php?action=rsd"/>
+<link rel="license" href="http://www.gnu.org/copyleft/fdl.html"/>
+<script>window.applyPref=()=>{var e;try{const t=document.documentElement,i=window.localStorage.getItem("skin-citizen-theme"),n=window.localStorage.getItem("skin-citizen-fontsize"),l=window.localStorage.getItem("skin-citizen-pagewidth"),o=window.localStorage.getItem("skin-citizen-lineheight");null!==i&&(t.classList.remove(...(e="skin-citizen-",["auto","dark","light"].map(t=>e+t))),t.classList.add("skin-citizen-"+i)),null!==n&&t.style.setProperty("font-size",n),null!==l&&t.style.setProperty("--width-layout",l),null!==o&&t.style.setProperty("--line-height",o)}catch(t){}},window.applyPref();</script>
+<meta property="og:title" content="Main Page"/>
+<meta property="og:site_name" content="Manjaro"/>
+<meta property="og:url" content="https://wiki.manjaro.org/index.php/Main_Page"/>
+<meta property="og:image" content="https://wiki.manjaro.org/images/logo.png"/>
+<meta property="article:modified_time" content="2024-10-21T22:52:23Z"/>
+<meta property="article:published_time" content="2024-10-21T22:52:23Z"/>
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"article","name":"Manjaro","headline":"Manjaro","mainEntityOfPage":"Main Page","identifier":"https:\/\/wiki.manjaro.org\/index.php\/Main_Page","url":"https:\/\/wiki.manjaro.org\/index.php\/Main_Page","dateModified":"2024-10-21T22:52:23Z","datePublished":"2024-10-21T22:52:23Z","image":{"@type":"ImageObject","url":"https:\/\/wiki.manjaro.org\/images\/logo.png"},"author":{"@type":"Organization","name":"Manjaro","url":"\/\/wiki.manjaro.org","logo":{"@type":"ImageObject","url":"https:\/\/wiki.manjaro.org\/images\/logo.png","caption":"Manjaro"}},"publisher":{"@type":"Organization","name":"Manjaro","url":"\/\/wiki.manjaro.org","logo":{"@type":"ImageObject","url":"https:\/\/wiki.manjaro.org\/images\/logo.png","caption":"Manjaro"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/wiki.manjaro.org\/index.php?title=Special:Search&search={search_term}","query-input":"required name=search_term"}}</script>
+</head>
+<body class="skin-citizen-has-toc mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Main_Page rootpage-Main_Page skin-citizen action-view">
+<header class="mw-header">
+	<input 
+	type="checkbox" 
+	id="mw-drawer-checkbox" 
+	class="mw-checkbox-hack-checkbox">
+<label
+	id="mw-drawer-button" 
+	class="mw-checkbox-hack-button mw-header-button" 
+	for="mw-drawer-checkbox"
+	role="button"
+	aria-controls="mw-drawer"
+	tabindex="0">
+	Toggle menu
+</label>
+<div id="mw-drawer-button-icon">
+	<div id="mw-drawer-button-icon-1" class="mw-drawer-button-icon-div"></div>
+	<div id="mw-drawer-button-icon-2" class="mw-drawer-button-icon-div"></div>
+	<div id="mw-drawer-button-icon-3" class="mw-drawer-button-icon-div"></div>
+</div>
+<aside id="mw-drawer">
+	<header id="mw-drawer-header">
+		<div id="mw-drawer-logo" role="banner">
+			<a  title="Visit the main page" href="/index.php/Main_Page" class="mw-logo">
+				<img class="mw-logo-icon" src="/images/logo.png"alt="" aria-hidden="true" height="50" width="50">
+				<span class="mw-logo-container">
+					<span class="mw-logo-wordmark">Manjaro</span>
+				</span>
+			</a>
+		</div>
+		<div id="mw-drawer-sitestats">
+			<div class="sitestats-item" id="sitestats-articles">
+				<div class="sitestats-item-value">333</div>
+				<div class="sitestats-item-label">articles</div>
+			</div>
+			<div class="sitestats-item" id="sitestats-images">
+				<div class="sitestats-item-value">256</div>
+				<div class="sitestats-item-label">files</div>
+			</div>
+			<div class="sitestats-item" id="sitestats-users">
+				<div class="sitestats-item-value">2,729</div>
+				<div class="sitestats-item-label">users</div>
+			</div>
+			<div class="sitestats-item" id="sitestats-edits">
+				<div class="sitestats-item-value">42,692</div>
+				<div class="sitestats-item-label">edits</div>
+			</div>
+		</div>
+	</header>
+	<section id="mw-drawer-menu">
+		<nav class="mw-portal" id="p-navigation" aria-labelledby="p-navigation-label" 
+	 >
+	<h3 id="p-navigation-label">Navigation</h3>
+	<ul><li id="n-mainpage-description"><a href="/index.php/Main_Page" title="Visit the main page [z]" accesskey="z">Main page</a></li><li id="n-recentchanges"><a href="/index.php/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/index.php/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-help-mediawiki"><a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents">Help about MediaWiki</a></li><li id="t-specialpages"><a href="/index.php/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-upload"><a href="/index.php/Special:Upload" title="Upload files [u]" accesskey="u">Upload file</a></li></ul>
+	
+</nav>
+		
+		
+	</section>
+</aside>
+	<div id="mw-header-siteinfo">
+		<a id="header-sitetitle" class="mw-wiki-title"  title="Visit the main page" href="/index.php/Main_Page"><span class="mw-logo-wordmark">Manjaro</span>
+</a>
+		<a id="header-pagetitle" href="#top" title="Back to top [home]">Main Page</a>
+	</div>
+	<div id="mw-header-tools">
+		<nav class="mw-portal mw-portal-empty" id="p-personal-extra" aria-labelledby="p-personal-extra-label" 
+	 >
+	<h3 id="p-personal-extra-label" class="screen-reader-text">personal-extra</h3>
+	<ul></ul>
+	
+</nav>
+		<input 
+	type="checkbox" 
+	id="personalmenu-checkbox" 
+	class="mw-checkbox-hack-checkbox">
+<label
+	id="personalmenu-button" 
+	class="mw-checkbox-hack-button mw-header-button" 
+	for="personalmenu-checkbox"
+	role="button"
+	title="Toggle personal menu"
+	aria-controls="personalmenu">
+	Toggle personal menu
+</label>
+<nav id="personalmenu">
+	<nav class="mw-portal" id="p-personal" aria-labelledby="p-personal-label" 
+	 >
+	<h3 id="p-personal-label" class="screen-reader-text">Personal tools</h3>
+	<ul><li id="pt-uls" class="active"><a href="#" class="uls-trigger">English</a></li><li id="pt-createaccount"><a href="/index.php?title=Special:CreateAccount&amp;returnto=Main+Page" title="You are encouraged to create an account and log in; however, it is not mandatory">Create account</a></li><li id="pt-login"><a href="/index.php?title=Special:UserLogin&amp;returnto=Main+Page" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul>
+	
+</nav>
+</nav>
+		<input
+	type="checkbox" 
+	id="search-checkbox" 
+	class="mw-checkbox-hack-checkbox">
+<label
+	id="search-toggle" 
+	class="mw-checkbox-hack-button mw-header-button" 
+	for="search-checkbox"
+	role="button" 
+	title="Toggle search [/]"
+	aria-controls="searchform">
+	Toggle search
+</label>
+<div id="search-toggle-icon">
+	<div id="search-toggle-icon-1" class="search-toggle-icon-div"></div>
+	<div id="search-toggle-icon-2" class="search-toggle-icon-div"></div>
+	<div id="search-toggle-icon-3" class="search-toggle-icon-div"></div>
+</div>
+<form action="/index.php" role="search" id="searchform" autocomplete="off">
+	<input type="hidden" name="title" value="Special:Search">
+	<label class="screen-reader-text" for="searchInput">Search</label>
+	<div id="searchform-icon"></div>
+	<input type="search" name="search" placeholder="Search Manjaro" autocapitalize="sentences" title="Search Manjaro [f]" accesskey="f" id="searchInput"/>
+	<a
+		id="searchform-random" 
+		href="/index.php/Special:Random"
+		title="Random page">
+		<div id="searchform-random-label" class="screen-reader-text">
+			Random page
+		</div>
+	</a>
+</form> 
+
+	</div>
+</header>
+
+<main class="mw-body" id="content">
+	<div id="siteNotice"></div>
+	
+	<header class="mw-body-header">
+		<div class="page-heading">
+			<div class="firstHeading-container">
+				<h1 id="firstHeading" class="firstHeading" lang="en">Main Page</h1>
+				
+				<div class="mw-indicators">
+				</div>			</div>
+			<div id="siteSub">From Manjaro</div>
+		</div>
+			<div class="page-actions">
+				<nav class="mw-portal" id="p-views" aria-labelledby="p-views-label" 
+	 >
+	<h3 id="p-views-label" class="screen-reader-text">Views</h3>
+	<ul><li id="ca-view" class="selected"><a href="/index.php/Main_Page">View</a></li><li id="ca-viewsource"><a href="/index.php?title=Main_Page&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/index.php?title=Main_Page&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul>
+	
+</nav>
+				<div class="page-actions-more">
+					<nav class="page-actions-more-menu">
+						<nav class="mw-portal mw-portal-empty" id="p-actions" aria-labelledby="p-actions-label" 
+	 >
+	<h3 id="p-actions-label" class="screen-reader-text">Actions</h3>
+	<ul></ul>
+	
+</nav>
+						<nav class="mw-portal" id="p-namespaces" aria-labelledby="p-namespaces-label" 
+	 >
+	<h3 id="p-namespaces-label">Namespaces</h3>
+	<ul><li id="ca-nstab-main" class="selected"><a href="/index.php/Main_Page" title="View the content page [c]" accesskey="c">Main page</a></li><li id="ca-talk"><a href="/index.php/Talk:Main_Page" rel="discussion" title="Discussion about the content page [t]" accesskey="t">Discussion</a></li></ul>
+	
+</nav>
+						<nav class="mw-portal mw-portal-empty" id="p-variants" aria-labelledby="p-variants-label" 
+	 >
+	<h3 id="p-variants-label">Variants</h3>
+	<ul></ul>
+	
+</nav>
+						<nav class="mw-portal" id="p-tb" aria-labelledby="p-tb-label" 
+	 >
+	<h3 id="p-tb-label">Tools</h3>
+	<ul><li id="t-whatlinkshere"><a href="/index.php/Special:WhatLinksHere/Main_Page" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/index.php/Special:RecentChangesLinked/Main_Page" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-print"><a href="javascript:print();" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/index.php?title=Main_Page&amp;oldid=53522" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/index.php?title=Main_Page&amp;action=info" title="More information about this page">Page information</a></li></ul>
+	
+</nav>
+					</nav>
+				</div>
+			</div>
+	</header>
+	<div id="bodyContent" class="citizen-body">
+		<div id="contentSub"></div>
+		
+		<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p><br />
+</p>
+<center style="background-color:#455A64; border-radius:5px; box-shadow:0 3px 6px rgba(0,0,0,0.04),0 3px 6px rgba(0,0,0,0.0575);"><div class="center"><div class="floatnone"><a href="/index.php/File:Block-logo.png" class="image"><img alt="Block-logo.png" src="/images/1/18/Block-logo.png" decoding="async" width="100" height="121" data-file-width="345" data-file-height="419" /></a></div></div></center>
+<p><br />
+</p>
+<div class="mw-pt-languages noprint" lang="en" dir="ltr"><div class="mw-pt-languages-label">Other languages:</div><div class="mw-pt-languages-list autonym"><a href="/index.php/Main_Page/de" class="mw-pt-progress mw-pt-progress--med" title="Hauptseite (51% translated)" lang="de">Deutsch</a>&#160;• ‎<span class="mw-pt-languages-ui mw-pt-languages-selected mw-pt-progress mw-pt-progress--complete" lang="en">English</span>&#160;• ‎<a href="/index.php/Main_Page/nl" class="mw-pt-progress mw-pt-progress--stub" title="Hoofd pagina (1% translated)" lang="nl">Nederlands</a>&#160;• ‎<a href="/index.php/Main_Page/tr" class="mw-pt-progress mw-pt-progress--med" title="Manjaro Wiki Anasayfa (49% translated)" lang="tr">Türkçe</a>&#160;• ‎<a href="/index.php/Main_Page/da" class="mw-pt-progress mw-pt-progress--stub" title="Forside (16% translated)" lang="da">dansk</a>&#160;• ‎<a href="/index.php/Main_Page/es" class="mw-pt-progress mw-pt-progress--complete" title="Página principal (100% translated)" lang="es">español</a>&#160;• ‎<a href="/index.php/Main_Page/fr" class="mw-pt-progress mw-pt-progress--med" title="Accueil (49% translated)" lang="fr">français</a>&#160;• ‎<a href="/index.php/Main_Page/pl" class="mw-pt-progress mw-pt-progress--stub" title="Strona główna (2% translated)" lang="pl">polski</a>&#160;• ‎<a href="/index.php/Main_Page/pt-br" class="mw-pt-progress mw-pt-progress--complete" title="Página Principal (100% translated)" lang="pt-BR">português do Brasil</a>&#160;• ‎<a href="/index.php/Main_Page/ro" class="mw-pt-progress mw-pt-progress--complete" title="Pagina principală (100% translated)" lang="ro">română</a>&#160;• ‎<a href="/index.php/Main_Page/el" class="mw-pt-progress mw-pt-progress--stub" title="Κεντρική Σελίδα (1% translated)" lang="el">Ελληνικά</a>&#160;• ‎<a href="/index.php/Main_Page/ru" class="mw-pt-progress mw-pt-progress--complete" title="Главная страница (100% translated)" lang="ru">русский</a>&#160;• ‎<a href="/index.php/Main_Page/uk" class="mw-pt-progress mw-pt-progress--low" title="Головна сторінка (21% translated)" lang="uk">українська</a>&#160;• ‎<a href="/index.php/Main_Page/he" class="mw-pt-progress mw-pt-progress--med" title="עמוד ראשי (48% translated)" lang="he">עברית</a>&#160;• ‎<a href="/index.php/Main_Page/ar" class="mw-pt-progress mw-pt-progress--stub" title="الصفحة الرئيسية (10% translated)" lang="ar">العربية</a>&#160;• ‎<a href="/index.php/Main_Page/fa" class="mw-pt-progress mw-pt-progress--stub" title="برگهٔ اصلی (16% translated)" lang="fa">فارسی</a>&#160;• ‎<a href="/index.php/Main_Page/zh-cn" class="mw-pt-progress mw-pt-progress--med" title="首页 (49% translated)" lang="zh-Hans-CN">中文（中国大陆）‎</a>&#160;• ‎<a href="/index.php/Main_Page/ja" class="mw-pt-progress mw-pt-progress--med" title="メインページ (58% translated)" lang="ja">日本語</a></div></div>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Getting_Started"><span class="tocnumber">1</span> <span class="toctext">Getting Started</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Overview"><span class="tocnumber">1.1</span> <span class="toctext">Overview</span></a></li>
+<li class="toclevel-2"><a href="#Online_and_Support"><span class="tocnumber">1.2</span> <span class="toctext">Online and Support</span></a></li>
+<li class="toclevel-2"><a href="#Get_Manjaro"><span class="tocnumber">1.3</span> <span class="toctext">Get Manjaro</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-2"><a href="#Customization_and_Configuration"><span class="tocnumber">2</span> <span class="toctext">Customization and Configuration</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Boot_.2F_Startup"><span class="tocnumber">2.1</span> <span class="toctext">Boot / Startup</span></a></li>
+<li class="toclevel-2"><a href="#DEs_.2F_WMs"><span class="tocnumber">2.2</span> <span class="toctext">DEs / WMs</span></a></li>
+<li class="toclevel-2"><a href="#Software_Management"><span class="tocnumber">2.3</span> <span class="toctext">Software Management</span></a></li>
+<li class="toclevel-2"><a href="#Hardware_.2F_MSM"><span class="tocnumber">2.4</span> <span class="toctext">Hardware / MSM</span></a></li>
+<li class="toclevel-2"><a href="#Network_.2F_Internet"><span class="tocnumber">2.5</span> <span class="toctext">Network / Internet</span></a></li>
+<li class="toclevel-2"><a href="#System_.2F_Misc"><span class="tocnumber">2.6</span> <span class="toctext">System / Misc</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-3"><a href="#Troubleshooting"><span class="tocnumber">3</span> <span class="toctext">Troubleshooting</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Boot_.2F_Startup_2"><span class="tocnumber">3.1</span> <span class="toctext">Boot / Startup</span></a></li>
+<li class="toclevel-2"><a href="#Software_Management_2"><span class="tocnumber">3.2</span> <span class="toctext">Software Management</span></a></li>
+<li class="toclevel-2"><a href="#Hardware"><span class="tocnumber">3.3</span> <span class="toctext">Hardware</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#More"><span class="tocnumber">4</span> <span class="toctext">More</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Getting_Started">Getting Started</span></h2>
+<div class="home-grid">
+<div id="home-overview" class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Overview">Overview</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro" title="Special:MyLanguage/Manjaro">Manjaro Overview</a></div>
+<div class="home-card-label">Various articles to answer all your questions.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Using_Manjaro_for_Beginners" title="Special:MyLanguage/Using Manjaro for Beginners">Using Manjaro</a></div>
+<div class="home-card-label">New to Manjaro? Start here for an introduction!</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Using_Manjaro_for_Windows_users" title="Special:MyLanguage/Using Manjaro for Windows users">Coming From Windows</a></div>
+<div class="home-card-label">Go here if you're a Windows user trying Linux or Manjaro!</div>
+</div>
+<div id="home-support" class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Online_and_Support">Online and Support</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro_Online" title="Special:MyLanguage/Manjaro Online">Manjaro Online</a></div>
+<div class="home-card-label">Our forum, Twitter, Matrix, Reddit, and Facebook accounts.</div>
+<div class="home-link-button"> <a rel="nofollow" class="external text" href="https://manjaro.org/enterprise">Enterprise Support</a></div>
+<div class="home-card-label"> Contact us about various support services for your business.</div>
+<div class="home-link-button"> <a rel="nofollow" class="external text" href="https://gitlab.manjaro.org">Sources</a></div>
+<div class="home-card-label"> Software sources and development.</div>
+</div>
+<div id="home-getman" class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Get_Manjaro">Get Manjaro</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Download_Manjaro" title="Special:MyLanguage/Download Manjaro">Download Manjaro</a></div>
+<div class="home-card-label">Where to find the latest and greatest Manjaro releases.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Check_a_Downloaded_ISO_Image_For_Errors" title="Special:MyLanguage/Check a Downloaded ISO Image For Errors">Check an ISO Image For Errors</a></div>
+<div class="home-card-label">Check your Manjaro download for errors in Linux and Windows.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Burn_an_ISO_File" title="Special:MyLanguage/Burn an ISO File">Burn an ISO File</a></div>
+<div class="home-card-label">Burn Manjaro to CD/DVD or USB stick in Linux and Windows.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Installation_Guides" title="Special:MyLanguage/Installation Guides">Install Manjaro</a></div>
+<div class="home-card-label">Installation and partitioning guides for beginners and experienced users.</div>
+</div>
+</div>
+<h2><span class="mw-headline" id="Customization_and_Configuration">Customization and Configuration</span></h2>
+<div class="home-grid">
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="Boot_/_Startup"></span><span class="mw-headline" id="Boot_.2F_Startup">Boot / Startup</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/BIOS_and_UEFI" title="Special:MyLanguage/BIOS and UEFI">BIOS and UEFI</a></div>
+<div class="home-card-label">How to enable virtualization, run Manjaro on Windows 10 systems, and more!</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Display_Managers_/_Login_Screens" title="Special:MyLanguage/Display Managers / Login Screens">Display Managers / Login Screens</a></div>
+<div class="home-card-label">Install, configure, or even bypass LightDM, GDM, SDDM, LXDM.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Fstab_-_Use_SystemD_automount" title="Special:MyLanguage/Fstab - Use SystemD automount">Fstab - Use SystemD automount</a></div>
+<div class="home-card-label">SystemD and /etc/fstab options for device mounting.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Make_GRUB_menu_%26_boot-up/down_fonts_bigger" title="Special:MyLanguage/Make GRUB menu &amp; boot-up/down fonts bigger">Larger GRUB, Boot, and Shutdown Fonts</a></div>
+<div class="home-card-label">How to increase the size of boot, shutdown, and GRUB menu fonts.</div>
+<div class="home-link-button"> <a href="/index.php/Special:MyLanguage/Plymouth" title="Special:MyLanguage/Plymouth">Plymouth boot splash</a></div>
+<div class="home-card-label"> Configure or remove plymouth boot splash.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="DEs_/_WMs"></span><span class="mw-headline" id="DEs_.2F_WMs">DEs / WMs</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Basic_Tips_for_conky" title="Special:MyLanguage/Basic Tips for conky">Conky - Basic Tips</a></div>
+<div class="home-card-label">Conky can display a lot of useful information on your desktop.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Desktop_Environments" title="Special:MyLanguage/Desktop Environments">Desktop Environments and Window Managers</a></div>
+<div class="home-card-label">Install popular desktops and apply a range of desktop-specific configurations.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Set_all_Qt_app%27s_to_use_GTK%2B_font_%26_theme_settings" title="Special:MyLanguage/Set all Qt app&#39;s to use GTK+ font &amp; theme settings">Set all Qt apps to use GTK+ font &amp; theme settings</a></div>
+<div class="home-card-label">Ensure QT apps match GTK+ DE/WM theming.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Set_all_Java_apps_to_use_GTK%2B_font_%26_theme_settings" title="Special:MyLanguage/Set all Java apps to use GTK+ font &amp; theme settings">Set all Java apps to use GTK+ font &amp; theme settings</a></div>
+<div class="home-card-label">Ensure Java apps match GTK+ DE/WM theming.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Software_Management">Software Management</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Repositories_and_Servers" title="Special:MyLanguage/Repositories and Servers">Repositories and Servers</a></div>
+<div class="home-card-label">Change repositories, find the fastest mirrors, etc.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Pacman" title="Special:MyLanguage/Pacman">Pacman</a></div>
+<div class="home-card-label">Instructions for using the <b>Pac</b>kage <b>Man</b>ager and more.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Graphical_Software_Managers" title="Special:MyLanguage/Graphical Software Managers">Graphical Software Managers</a></div>
+<div class="home-card-label">There is a range of user-friendly software managers available.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Arch_User_Repository" title="Special:MyLanguage/Arch User Repository">Arch User Repository</a></div>
+<div class="home-card-label">Learn about and use the AUR.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Flatpak" title="Special:MyLanguage/Flatpak">Flatpak</a></div>
+<div class="home-card-label">Extend your software library using Flatpaks.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Snap" title="Special:MyLanguage/Snap">Snap</a></div>
+<div class="home-card-label">Install and manage Snaps on Manjaro.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Software_Applications" title="Special:MyLanguage/Software Applications">Software Applications</a></div>
+<div class="home-card-label">A collection of tips and configurations for many applications.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="Hardware_/_MSM"></span><span class="mw-headline" id="Hardware_.2F_MSM">Hardware / MSM</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro_Settings_Manager" title="Special:MyLanguage/Manjaro Settings Manager">Manjaro Settings Manager</a></div>
+<div class="home-card-label">MSM can set your Language, User Account, Kernel, Time and Date, Graphics Card Drivers, and more.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro_Hardware_Detection" title="Special:MyLanguage/Manjaro Hardware Detection">Manjaro Hardware Detection</a></div>
+<div class="home-card-label">Kernels and Drivers (mhwd).</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Configure_Graphics_Cards" title="Special:MyLanguage/Configure Graphics Cards">Configure Graphics Cards</a></div>
+<div class="home-card-label">View, install, remove, or reinstall GPU drivers and much more.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Power_Management" title="Special:MyLanguage/Power Management">Power Management</a></div>
+<div class="home-card-label">Got the power? No? Then optimize it!</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Printing" title="Special:MyLanguage/Printing">Printing</a></div>
+<div class="home-card-label">Enable printing and add printers.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Wacom_Tablet_And_Pen" title="Special:MyLanguage/Wacom Tablet And Pen">Wacom Tablet And Pen</a></div>
+<div class="home-card-label">Configuring tablets and pens.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro-ARM" title="Special:MyLanguage/Manjaro-ARM">Manjaro-ARM</a></div>
+<div class="home-card-label">Tips specific to ARM systems.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="Network_/_Internet"></span><span class="mw-headline" id="Network_.2F_Internet">Network / Internet</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Internet_Browsers" title="Special:MyLanguage/Internet Browsers">Internet Browsers</a></div>
+<div class="home-card-label">Security, Customization, and Configuration.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Firewalls_and_Security" title="Special:MyLanguage/Firewalls and Security">Firewalls and Security</a></div>
+<div class="home-card-label">Firewalls and Security on Manjaro.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Sync_dynamic_IP_with_openDNS_service_via_ddclient" title="Special:MyLanguage/Sync dynamic IP with openDNS service via ddclient">Sync dynamic IP with openDNS service via ddclient</a></div>
+<div class="home-card-label">Solution for update dynamic IP for openDNS service.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Keyboard_and_Mouse_Sharing" title="Special:MyLanguage/Keyboard and Mouse Sharing">Keyboard and Mouse Sharing</a></div>
+<div class="home-card-label">Use a mouse and keyboard across multiple machines &amp; operating systems.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Networking" title="Special:MyLanguage/Networking">Networking</a></div>
+<div class="home-card-label">Managing networking.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Using_Samba_in_your_File_Manager" title="Special:MyLanguage/Using Samba in your File Manager">Using Samba in your File Manager</a></div>
+<div class="home-card-label">How to set up Samba share in your network.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Sharing_files_with_Python" title="Special:MyLanguage/Sharing files with Python">Sharing files with Python</a></div>
+<div class="home-card-label">Using Python's built-in network capabilities to share files.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Using_autofs_(automount)_with_NFS" title="Special:MyLanguage/Using autofs (automount) with NFS">Using autofs (automount) with NFS</a></div>
+<div class="home-card-label">One of the many ways to mount shares.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="System_/_Misc"></span><span class="mw-headline" id="System_.2F_Misc">System / Misc</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Manjaro_Polkit_Rules" title="Special:MyLanguage/Manjaro Polkit Rules">Manjaro Polkit Rules</a></div>
+<div class="home-card-label">The policykit rules implemented by Manjaro.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Add_a_Storage_Partition_%26_Modify_your_System_to_Suit" title="Special:MyLanguage/Add a Storage Partition &amp; Modify your System to Suit">Add a Storage Partition &amp; Modify your System to Suit</a></div>
+<div class="home-card-label">How to shrink and add a partition and make Manjaro know where &amp; what it is.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Aliases_in_.bashrc" title="Special:MyLanguage/Aliases in .bashrc">Aliases in .bashrc</a></div>
+<div class="home-card-label">Shortcuts for your terminal.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Developer_Tools" title="Special:MyLanguage/Developer Tools">Developer Tools</a></div>
+<div class="home-card-label">Set of tools used by Manjaro developers and advanced users.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/File_Systems" title="Special:MyLanguage/File Systems">File Systems</a></div>
+<div class="home-card-label">Information on different file systems, how they work, and how to use them.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Swap" title="Special:MyLanguage/Swap">Managing Swap</a></div>
+<div class="home-card-label">All about swap space.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Limit_the_size_of_.log_files_%26_the_journal" title="Special:MyLanguage/Limit the size of .log files &amp; the journal">Management of the Systemd Journal &amp; of .log files</a></div>
+<div class="home-card-label">Manage Systemd's Journal &amp; syslog-ng's /var/log/*log files.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Linux_Security" title="Special:MyLanguage/Linux Security">Linux Security</a></div>
+<div class="home-card-label">Information on root and superuser passwords.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/How_to_mount_Windows_(NTFS)_filesystem_due_to_hibernation" title="Special:MyLanguage/How to mount Windows (NTFS) filesystem due to hibernation">How to mount Windows (NTFS) filesystem due to hibernation</a></div>
+<div class="home-card-label">Solutions &amp; workarounds for various Windows versions.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Keyboard_Shortcuts" title="Special:MyLanguage/Keyboard Shortcuts">Keyboard Shortcuts</a></div>
+<div class="home-card-label">Set custom keyboard bindings.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Viewing_and_editing_configuration_files" title="Special:MyLanguage/Viewing and editing configuration files">Viewing and editing configuration files</a></div>
+<div class="home-card-label">How to view and edit files in each Manjaro edition.</div>
+</div>
+</div>
+<h2><span class="mw-headline" id="Troubleshooting">Troubleshooting</span></h2>
+<div class="home-grid">
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span id="Boot_/_Startup_2"></span><span class="mw-headline" id="Boot_.2F_Startup_2">Boot / Startup</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Restore_the_GRUB_Bootloader" title="Special:MyLanguage/Restore the GRUB Bootloader">Restore the GRUB Bootloader</a></div>
+<div class="home-card-label">Can't boot Manjaro? You may be able to repair rather than reinstall!</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Preserve_Manjaro_Bootloader" title="Special:MyLanguage/Preserve Manjaro Bootloader">Preserve Manjaro Bootloader</a></div>
+<div class="home-card-label">Prevent Manjaro's GRUB from being overridden.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Kernel_Fails_to_Load_(pata_acpi_error)" title="Special:MyLanguage/Kernel Fails to Load (pata acpi error)">Kernel Fails to Load / "Unable to Find Device" Error</a></div>
+<div class="home-card-label">Solution for a problem that affects certain computers using JMicron chips.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Software_Management_2">Software Management</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/pacman_troubleshooting" title="Special:MyLanguage/pacman troubleshooting">Common Issues and Pacman Troubleshooting</a></div>
+<div class="home-card-label">Troubleshooting common issues related to pacman.</div>
+<div class="home-link-button"> <a href="/index.php/Special:MyLanguage/Downgrading_packages" title="Special:MyLanguage/Downgrading packages">Downgrade Packages</a></div>
+<div class="home-card-label"> If required, downgrading packages is possible.</div>
+</div>
+<div class="home-card home-card-col2 home-card-row3">
+<h3 class="home-card-header"><span class="mw-headline" id="Hardware">Hardware</span></h3>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Did_X.server_recognise_your_monitor_correctly%3F" title="Special:MyLanguage/Did X.server recognise your monitor correctly?">Did X.server recognise your monitor correctly?</a></div>
+<div class="home-card-label">A quick test in the Terminal.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/ALSA" title="Special:MyLanguage/ALSA">Advanced Linux Sound Architecture (ALSA)</a></div>
+<div class="home-card-label">Troubleshooting common issues related to ALSA.</div>
+<div class="home-link-button"> <a href="/index.php/Special:MyLanguage/Western_Digital_Green_-_Drive_Fix_-_Linux" title="Special:MyLanguage/Western Digital Green - Drive Fix - Linux">Fix for WD Green Drives</a></div>
+<div class="home-card-label"> Western Digital Green drives have a peculiar problem.</div>
+</div>
+</div>
+<p><br />
+</p>
+<h2><span class="mw-headline" id="More">More</span></h2>
+<div class="home-grid">
+<div class="home-card home-card-col2 home-card-row3">
+<div class="home-link-button"><a class="external text" href="//www.mediawiki.org/wiki/Help:Contents">User's Guide</a></div>
+<div class="home-card-label">Full user guide on every aspect of Wiki authorship and maintenance.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Basic_Submission_Rules" title="Special:MyLanguage/Basic Submission Rules">Basic Submission Rules</a></div>
+<div class="home-card-label">How to create an account, and the dos and do-nots for Wiki contributors.</div>
+<div class="home-link-button"><a href="/index.php/Special:MyLanguage/Contributing" title="Special:MyLanguage/Contributing">Contributing</a></div>
+<div class="home-card-label">The starting point for those willing to contribute to the wiki.</div>
+<div class="home-link-button"><a rel="nofollow" class="external text" href="https://wiki.manjaro.org/index.php?title=Category:Contents_Page">Contents</a></div>
+<div class="home-card-label">For a page containing a list of all Wiki guides and tutorials sorted alphabetically.</div>
+</div>
+</div>
+<!-- 
+NewPP limit report
+Cached time: 20251005100004
+Cache expiry: 86400
+Dynamic content: false
+Complications: []
+CPU time usage: 0.084 seconds
+Real time usage: 0.107 seconds
+Preprocessor visited node count: 500/1000000
+Post‐expand include size: 0/2097152 bytes
+Template argument size: 0/2097152 bytes
+Highest expansion depth: 2/40
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 2981/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
+
+<!-- Saved in parser cache with key manjarowiki_fZ7KiA:pcache:idhash:1-0!canonical and timestamp 20251005100004 and revision id 53522. Serialized with JSON.
+ -->
+</div>
+<div class="printfooter">Retrieved from "<a dir="ltr" href="https://wiki.manjaro.org/index.php?title=Main_Page&amp;oldid=53522">https://wiki.manjaro.org/index.php?title=Main_Page&amp;oldid=53522</a>"</div></div>
+		<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/index.php/Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="/index.php?title=Category:Top_level&amp;action=edit&amp;redlink=1" class="new" title="Category:Top level (page does not exist)">Top level</a></li></ul></div></div>
+	</div>
+</main>
+<div id='mw-data-after-content'>
+	<div class="mw-cookiewarning-container"><div class="mw-cookiewarning-text"><span>Cookies help us deliver our services. By using our services, you agree to our use of cookies.</span></div><form method="POST"><div class='oo-ui-layout oo-ui-horizontalLayout'><span aria-disabled='false' class='oo-ui-widget oo-ui-widget-enabled oo-ui-inputWidget oo-ui-buttonElement oo-ui-buttonElement-framed oo-ui-labelElement oo-ui-flaggedElement-primary oo-ui-flaggedElement-progressive oo-ui-buttonInputWidget'><button type='submit' tabindex='0' aria-disabled='false' name='disablecookiewarning' value='OK' class='oo-ui-inputWidget-input oo-ui-buttonElement-button'><span class='oo-ui-iconElement-icon oo-ui-iconElement-noIcon oo-ui-image-invert'></span><span class='oo-ui-labelElement-label'>OK</span><span class='oo-ui-indicatorElement-indicator oo-ui-indicatorElement-noIndicator oo-ui-image-invert'></span></button></span></div></form></div>
+</div>
+
+
+<footer class="mw-footer" >
+	<div class="last-modified-bar">
+		<div class="last-modified-bar-content">
+			<div class="last-modified-bar-icon"></div>
+			<div class="last-modified-bar-text"> This page was last edited on 21 October 2024, at 22:52.</div>
+		</div>
+	</div>
+	<div id="footer-content">
+		<h2 id="footer-sitetitle" class="mw-wiki-title"><span class="mw-logo-wordmark">Manjaro</span>
+</h2>
+		<p id="footer-desc">© Copyright 2022 Manjaro GmbH &amp; Co. KG All rights reserved.</p>
+		<nav id="footer-places" >
+	<ul>
+		<li id="footer-places-privacy"><a href="/index.php/Manjaro:Privacy_policy" title="Manjaro:Privacy policy">Privacy policy</a></li>
+		<li id="footer-places-about"><a href="/index.php/Manjaro:About" title="Manjaro:About">About Manjaro</a></li>
+		<li id="footer-places-disclaimer"><a href="/index.php/Manjaro:General_disclaimer" title="Manjaro:General disclaimer">Disclaimers</a></li>
+		<li id="footer-places-mobileview"><a href="//wiki.manjaro.org/index.php?title=Main_Page&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+	</ul>
+</nav>
+		<nav id="footer-info" >
+	<ul>
+		<li id="footer-info-copyright">Content is available under <a class="external" rel="nofollow" href="http://www.gnu.org/copyleft/fdl.html">GNU Free Documentation License 1.3 or later</a> unless otherwise noted.</li>
+	</ul>
+</nav>
+	</div>
+	<div id="footer-bottom">
+		<div id="footer-bottom-content">
+			<div id="footer-tagline">Powered by citizen theme</div>
+			<nav id="footer-icons" class="noprint">
+	<ul>
+		<li id="footer-copyrightico"><a href="http://www.gnu.org/copyleft/fdl.html"><img src="/resources/assets/licenses/gnu-fdl.png" alt="GNU Free Documentation License 1.3 or later" width="88" height="31" loading="lazy"/></a></li>
+		<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/"><img src="/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31" loading="lazy"/></a></li>
+	</ul>
+</nav>
+		</div>
+	</div>
+</footer>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.084","walltime":"0.107","ppvisitednodes":{"value":500,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":2,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":2981,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20251005100004","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":177});});</script>
+</body><!-- Cached/compressed 20251005155143 -->
+</html>
